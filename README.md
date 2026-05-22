@@ -297,6 +297,12 @@ CourseReward deployed to: 0x5FbDB2315678afecb367f032d93F642f64180aa3
 | Mocha           | 11.x     | Test framework                       |
 | Chai            | 6.x      | Assertion library                    |
 
+## Screenshot
+<img width="995" height="741" alt="Screenshot 2026-05-22 153618" src="https://github.com/user-attachments/assets/411f7541-786c-4200-b88d-76ff98182de0" />
+<img width="1610" height="940" alt="Screenshot 2026-05-22 153649" src="https://github.com/user-attachments/assets/cf3521fd-072c-42d3-b9c8-fbbb82b907d5" />
+<img width="1786" height="1012" alt="Screenshot 2026-05-22 153636" src="https://github.com/user-attachments/assets/68bf6d59-9def-437a-8dfc-97338f74de38" />
+
+
 ## Referensi
 
 - [Hardhat Documentation](https://hardhat.org/docs)
